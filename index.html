@@ -11,7 +11,8 @@
       content="Hustlers Agency is a youth-driven brand &amp; PR management agency in Polokwane, South Africa. Affordable branding, content production, social media and digital marketing for every brand."
     />
     <meta name="keywords" content="branding Polokwane, marketing agency Limpopo, PR agency South Africa, content production, social media management, Hustlers Agency" />
-    <link rel="canonical" href="https://hustlersagency.co.za/" />
+    <!-- Update these three to the custom domain once it is connected in Vercel. -->
+    <link rel="canonical" href="https://hustlers-agency.vercel.app/" />
 
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
@@ -26,9 +27,16 @@
       property="og:description"
       content="Youth-driven brand &amp; PR management agency in Polokwane. Branding, content production, social media and digital marketing that every brand can afford."
     />
-    <meta property="og:image" content="/favicon-512.png" />
+    <!-- Absolute URLs are required here: WhatsApp and Instagram will not
+         resolve a relative path when building a link preview. -->
+    <meta property="og:url" content="https://hustlers-agency.vercel.app/" />
+    <meta property="og:image" content="https://hustlers-agency.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hustlers Agency — Creative & Marketing Agency for Every Brand" />
     <meta property="og:locale" content="en_ZA" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://hustlers-agency.vercel.app/og-image.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

@@ -128,10 +128,22 @@ npx vercel        # preview deployment
 npx vercel --prod # production deployment
 ```
 
-### After going live
+### Live
 
-Update the `og:image` and `canonical` URLs in `index.html` to the real domain so link
-previews on WhatsApp and Instagram render correctly.
+- Production: <https://hustlers-agency.vercel.app>
+- Repository: <https://github.com/prometheusweb86-maker/hustlers-agency>
+
+The Vercel project is linked to the GitHub repo, so **every push to `main` redeploys
+automatically**.
+
+### When the custom domain is connected
+
+Add the domain in Vercel (Project → Settings → Domains), then update the three
+absolute URLs in `index.html` — `canonical`, `og:url` and `og:image` — to the new
+domain. Link previews on WhatsApp and Instagram read those absolute URLs and will keep
+pointing at the `.vercel.app` address until they are changed.
+
+The share image itself is `public/og-image.jpg` (1200 × 630).
 
 ---
 
